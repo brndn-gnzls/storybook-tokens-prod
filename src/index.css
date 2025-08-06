@@ -11,3 +11,9 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+#tabbutton-storybook-interactions-panel,
+#tabbutton-storybook-visual-testing-panel,
+  .tabbutton span {
+  display: none !important;
+}
